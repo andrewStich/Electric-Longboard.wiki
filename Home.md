@@ -4,14 +4,14 @@
 
 Check out our video [Here!](https://www.youtube.com/watch?v=KHuwPriVj1I&t=19s)
 
-##Overview
+## Overview
 This is the Bored Bros final project for CPE 185. We created an electric longboard that is controlled with an application on the user's android phone. While in use the user can view the direction the board is facing in the app.
 
-##Operation
+## Operation
 The user first must turn two power switches. One for the ESC/motor and one for the raspberry pi. Once powered on the user opens the app on their phone. The app first prompts them to turn on Bluetooth if they haven't then displays a list of paired devices. Once connected, the user is brought to the control screen which consists of a slide-bar, a stop button, and a disconnect button. the speed of the board is controlled with the slide-bar. to the left slows the board and to the right speed the board up. the stop button immediately cuts power to the motor, thus putting it in "neutral" so the board slows down naturally without throwing the user off.
 The disconnect button also cuts power to the motor in the same fashion, but it also closes the BT connection between the devices.
 
-##parts
+## parts
 The board consists of a few purchased electrical components:
 
 - 270KV brushless DC motor
@@ -28,7 +28,7 @@ The board consists of a few purchased electrical components:
 
 - A lot of Tape
 
-#How We Did It
+# How We Did It
 Using the parts above we had to connect everything together and strap it to the board. The diagram below shows how each part connects to each other.
 ![New Doc 2017-12-09 - Page 3.jpg](https://bitbucket.org/repo/qEgezRX/images/1483768300-New%20Doc%202017-12-09%20-%20Page%203.jpg)
 
@@ -36,7 +36,7 @@ There are really two circuits working together here to create a working product.
 
 The ESC is essentially a voltage controller that limits the voltage flowing from the battery to the motor. It does this by the means of a PWM input. the bigger the signal, the more voltage goes to the motor. A huge decision in this project was what to use to control this PWM signal. Many store-bought boards include an RF transmitter that the user holds to adjust the speed. Here at Bored Bros we decided that having a clumsy remote to add to your already full pockets wasn't going to cut it. Instead we decided to use your phone as the remote, and the PWM signal be controlled with a Raspberry Pi micro-computer.
 
-#Code Snippets
+# Code Snippets
 
 All the source code can be found here:
 
@@ -171,7 +171,7 @@ If the disconnect button is pressed we send 'q' over bluetooth
     }
 ```
 
-#Current State
+# Current State
 
 ![IMG_20171210_202954204.jpg](https://bitbucket.org/repo/qEgezRX/images/685306400-IMG_20171210_202954204.jpg)
 ![Capture1.JPG](https://bitbucket.org/repo/qEgezRX/images/1622199084-Capture1.JPG)
