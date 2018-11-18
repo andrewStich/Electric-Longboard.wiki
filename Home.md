@@ -42,7 +42,7 @@ All the source code can be found here:
 
 * [Android App Source Code](https://github.com/andrewStich/Electric-Longboard/tree/master/LED/app/src/main/java/com/boredbros/led)
 
-* [RPi Source Code](https://bitbucket.org/theboredbros/source/src/9c20e408e0f928506f2eb67558b9df443096dac2/RPi%20Source/Project.py?at=master&fileviewer=file-view-default)
+* [RPi Source Code](https://github.com/andrewStich/Electric-Longboard/tree/master/RPi%20Source)
 
 First, lets look at the program that runs on the Pi.
 After setting up the libraries and variables, the program enters an infinite loop. Once we're in the loop, we initialize a Bluetooth connection and start the PWM signal in the off position.
