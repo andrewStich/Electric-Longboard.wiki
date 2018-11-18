@@ -40,7 +40,7 @@ The ESC is essentially a voltage controller that limits the voltage flowing from
 
 All the source code can be found here:
 
-* [Android App Source Code](https://bitbucket.org/theboredbros/source/src/9c20e408e0f928506f2eb67558b9df443096dac2/LED/app/src/main/java/com/boredbros/led/?at=master)
+* [Android App Source Code](https://github.com/andrewStich/Electric-Longboard/tree/master/LED/app/src/main/java/com/boredbros/led)
 
 * [RPi Source Code](https://bitbucket.org/theboredbros/source/src/9c20e408e0f928506f2eb67558b9df443096dac2/RPi%20Source/Project.py?at=master&fileviewer=file-view-default)
 
